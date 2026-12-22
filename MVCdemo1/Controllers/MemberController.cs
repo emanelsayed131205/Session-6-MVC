@@ -12,6 +12,7 @@ namespace MVCdemo1.Controllers
         {
             this.memberService = memberService;
         }
+
         #region Get All Members
 
         // baseURL/Member/Index -> Get All Members
